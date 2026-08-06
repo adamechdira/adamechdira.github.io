@@ -47,4 +47,9 @@
     "tslint": "~5.15.0",
     "typescript": "~3.7.5"
   }
+  {
+  "engines": {
+    "node": "20.x"
+  }
+}
 }
